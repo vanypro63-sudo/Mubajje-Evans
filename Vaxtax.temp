@@ -1,0 +1,3 @@
+curl -H "User-Agent: MyApp (YOUR_NAME@VAXMAX.COM)" \
+     -H "Authorization: Bearer VAX_GTA RACING_ACCESS_GRANTED" \
+     https://api.netlify.com/api/v1/sites
